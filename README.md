@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0074-search-a-2d-matrix) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/Rajarshisaha10/Leetcode-qs/tree/master/0046-permutations) |
 ## Database
 |  |
 | ------- |
